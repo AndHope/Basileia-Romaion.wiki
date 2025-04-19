@@ -1,6 +1,23 @@
 # Journal Entry
 
 * file: [br_poznan_conference.txt](https://github.com/AndHope/Basileia-Romaion/blob/Germania-update/common/journal_entries/br_poznan_conference.txt)
+* Scripted Buttons:
+  * br_request_poznan_button
+  * br_request_pomorze_button
+  * br_fate_of_prussia_button
+  * br_counter_offer_button
+  * br_poznan_conference_approve_button
+  * br_poznan_conference_disapprove_button
+* Scopes:
+  * br_north_german_federation_scope: North german federation or Germany
+  * br_commonwealth_scope: Poland
+  * br_prussia_scope: Prussia
+* Variables:
+  * Global Var's:
+    * br_poznan_conference_initiator = br_north_german_federation_scope
+    * br_poznan_conference_target = br_commonwealth_scope
+    * br_poznan_conference_prussia_var = br_prussia_scope
+    * br_je_conference_of_poznan_proposal_x: "x is a number from 1 to 4, this var is for the demands
 
 # Scripted Buttons
 
