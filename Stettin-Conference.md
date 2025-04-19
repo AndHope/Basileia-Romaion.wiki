@@ -1,3 +1,8 @@
+# Decision
+
+* file: [br_poznan_conference.txt](https://github.com/AndHope/Basileia-Romaion/blob/Germania-update/common/journal_entries/br_poznan_conference.txt)
+* starts the journal entry
+
 # Journal Entry
 
 * file: [br_poznan_conference.txt](https://github.com/AndHope/Basileia-Romaion/blob/Germania-update/common/journal_entries/br_poznan_conference.txt)
@@ -42,6 +47,13 @@
 # Scripted Triggers
 
 * file: [br_poznan_conference_triggers.txt](https://github.com/AndHope/Basileia-Romaion/blob/Germania-update/common/scripted_triggers/br_poznan_conference_triggers.txt)
+* Variables:
+  * Global Var's:
+    * br_propose_independence_of_baltic_duchies_var
+    * br_propose_target_subjugation_of_baltic_duchies_var
+    * br_propose_initiator_subjugation_of_baltic_duchies_var
+    * br_propose_target_annexation_of_baltic_duchies_var
+    * br_propose_initiator_annexation_of_baltic_duchies_var
 
 # Scripted Effects
 
