@@ -32,6 +32,16 @@
 # Scripted Triggers
 
 * file: [br_poznan_conference_triggers.txt](https://github.com/AndHope/Basileia-Romaion/blob/Germania-update/common/scripted_triggers/br_poznan_conference_triggers.txt)
+* Variables:
+  * Global Var's:
+    * br_propose_prussian_annexation_of_memel_var
+    * br_propose_independence_of_prussia_var
+    * br_propose_plc_subjugation_of_prussia_var
+    * br_propose_ngf_subjugation_of_prussia_var
+    * br_propose_plc_annexation_of_prussia_var
+    * br_propose_ngf_annexation_of_prussia_var
+    * br_propose_initiator_takes_on_debt_of_target_var
+    * br_propose_initiator_gives_investment_rights_to_target_var
 
 # Scripted Effects
 
