@@ -1,4 +1,12 @@
- # To access the value of a scripted progress bar:
+# To access a variable
+The scripted progress bar is located within the JE scope so in order to access a variable or local_variable in the scope of the country you have to scope up.
+
+    set_bar_progress = {
+         name = balkfm_battenburg_support_progressbar
+         value = root.var:balkfm_battenburg_support_var
+    }
+ 
+# To access the value of a scripted progress bar:
     scope:journal_entry = {
         "scripted_bar_progress(br_hre_impending_revolution_1de_estate_progress_bar)" <= 45
     }
