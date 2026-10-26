@@ -6,7 +6,6 @@ This is a list of vanilla files that are still kept in the mod, these file usual
 # Common
 ## achievements
 * base_achievements.txt (easier to maintain a copy)
-* cots_achievements.txt (easier to maintain a copy)
 ## ai_strategies
 * 00_default_strategy.txt (not sure if it is easier to change to inject/replace)
 * 01_admin_strategies.txt (not sure if it is easier to change to inject/replace)
