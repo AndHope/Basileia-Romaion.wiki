@@ -1,12 +1,12 @@
 This is a list of vanilla files that are still kept in the mod, these file usually have some small changes from their vanilla versions and are either kept because they haven't been changed into custom files using inject/replace or they are kept because it is easier to maintain a copy compared to using inject/replace.
 
-cfd = check for deletion (these files should be checked to see if they can be deleted or not).
-cir = check if this file shouldn't be replaced with a custom file using inject/replace.
+* cfd = check for deletion (these files should be checked to see if they can be deleted or not).
+* cir = check if this file shouldn't be replaced with a custom file using inject/replace.
 
 # Common
 ## achievements
+* base_achievements.txt (easier to maintain a copy)
 * cots_achievements.txt (easier to maintain a copy)
-* standard_achievments.txt (easier to maintain a copy)
 ## ai_strategies
 * 00_default_strategy.txt (not sure if it is easier to change to inject/replace)
 * 01_admin_strategies.txt (not sure if it is easier to change to inject/replace)
@@ -25,7 +25,7 @@ cir = check if this file shouldn't be replaced with a custom file using inject/r
 * garibaldi_template.txt (cfd)
 * historical_leaders_asia.txt (seems to be a copy of a file that has ones existed but no longer does (cfd))
 ## coat_of_arms
-###template_list
+### template_list
 * coa_templates.txt (cir)
 ## country_creation
 * 00_releasable_countries.txt (cir)
