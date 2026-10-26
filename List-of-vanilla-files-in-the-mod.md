@@ -12,14 +12,6 @@ This is a list of vanilla files that are still kept in the mod, these file usual
 * 02_diplomatic_strategies.txt (not sure if it is easier to change to inject/replace)
 * 02_subject_diplomatic_strategies.txt (not sure if it is easier to change to inject/replace)
 ## character_templates
-* country_bol.txt (cfd)
-* country_brz-temp
-* country_brz.txt (cfd)
-* country_chl.txt (cfd)
-* country_clm.txt (cfd)
-* country_ecu.txt (cfd)
-* country_peu.txt (cfd)
-* country_vnz.txt (cfd)
 * fra2.txt (practically just a copy of the coutry_fra.txt file check if it needs to be overhault)
 * garibaldi_template.txt (cfd)
 * historical_leaders_asia.txt (seems to be a copy of a file that has ones existed but no longer does (cfd))
