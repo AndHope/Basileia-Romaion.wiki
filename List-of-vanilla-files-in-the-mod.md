@@ -2,10 +2,11 @@ This is a list of vanilla files that are still kept in the mod, these file usual
 
 * cfd = check for deletion (these files should be checked to see if they can be deleted or not).
 * cir = check if this file shouldn't be replaced with a custom file using inject/replace.
+* emc= easier to maintain a copy.
 
 # Common
 ## achievements
-* base_achievements.txt (easier to maintain a copy)
+* base_achievements.txt (emc)
 ## ai_strategies
 * 00_default_strategy.txt (not sure if it is easier to change to inject/replace)
 * 01_admin_strategies.txt (not sure if it is easier to change to inject/replace)
@@ -13,11 +14,11 @@ This is a list of vanilla files that are still kept in the mod, these file usual
 * 02_subject_diplomatic_strategies.txt (not sure if it is easier to change to inject/replace)
 ## character_templates
 * fra2.txt (practically just a copy of the coutry_fra.txt file check if it needs to be overhault)
-* garibaldi_template.txt (cfd)
+* garibaldi_template.txt (emc)
 * historical_leaders_asia.txt (seems to be a copy of a file that has ones existed but no longer does (cfd))
 ## coat_of_arms
 ### template_list
-* coa_templates.txt (cir)
+* coa_templates.txt (emc)
 ## country_creation
 * 00_releasable_countries.txt (cir)
 ## country_formation
