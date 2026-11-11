@@ -27,16 +27,6 @@ This is a list of vanilla files that are still kept in the mod, these file usual
 * 00_major_formables.txt (is kept because we want some vanilla formable to no longer be formable) (should still perhaps be touched up)
 ## customizable_localization
 * 99_ru_custom_loc.txt (emc)
-## dna_data.txt
-(all of these seem to have once been vanilla files, but their vanilla ones no longer seem to exist (cfd) but be carefull there seem to be mod files that reference these dna's)
-* 00_alfonso_1.txt
-* 00_amadeo_1.txt
-* 00_carlos_5.txt
-* 00_gioacchimo_3.txt
-* 00_jean_bourbon.txt
-* 00_leopold_2.txt
-* 00_manuel_2.txt
-* 00_umberto_1.txt
 ## game_rules
 * 00_game_rules.txt (cir)
 ## history
@@ -63,18 +53,6 @@ TODO
 01_player_objectives.txt (emc)
 ## on_actions
 * 00_on_actions_yearly.txt (emc)
-## parties
-* agrarian_party.txt (cir)
-* anarchist_party.txt (cir)
-* communist_party.txt (cir)
-* conservative_party.txt (cir)
-* fascist_party.txt (cir)
-* free_trade_party.txt (cir)
-* liberal_party.txt (cir)
-* military_party.txt (cir)
-* radical_party.txt (cir)
-* religious_party.txt (cir)
-* social_democrats_party.txt (cir)
 ## production_methods
 * 10_canals.txt (emc)
 ## script_values
