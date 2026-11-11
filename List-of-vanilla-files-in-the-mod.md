@@ -27,8 +27,6 @@ This is a list of vanilla files that are still kept in the mod, these file usual
 * 00_major_formables.txt (is kept because we want some vanilla formable to no longer be formable) (should still perhaps be touched up)
 ## customizable_localization
 * 99_ru_custom_loc.txt (emc)
-## game_rules
-* 00_game_rules.txt (cir)
 ## history
 TODO
 ## journal_entries
@@ -46,8 +44,6 @@ TODO
 * 02_peru_bolivia.txt (cir)
 * 02_south_american_national_identity.txt (cir)
 * 02_vargas.txt (cir)
-## mobilization_options
-* 00_mobilization_option.txt (emc)
 ## objectives
 00_objective_tutorial.txt (emc)
 01_player_objectives.txt (emc)
@@ -61,6 +57,8 @@ TODO
 ## scripted_buttons
 * 03_brazilian_amazon_scripted_buttons.txt (cfd)
 * 03_paraguay_scripted_buttons.txt (cfd)
+* brazilian_scripted_buttons.txt (cfd)
+* caudillo_buttons.txt (cfd)
 ## scripted_effects
 * 00_political_setup.txt (cir)
 * 00_starting_inventions.txt (cir)
